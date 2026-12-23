@@ -50,15 +50,21 @@ Fashion, friendship and a life full of possibilities. Currently in development.<
 
 ---
 
-## Open Source
+## 🌍 Open Source
 
 This profile is dedicated to sharing selected VexorStudio projects with the community.
 
-### Legacy Sensor — Open Source
+### Legacy Sensor — Now Open Source!
 
-The source code release is being prepared, including Legacy Sensor, Legacy Sensor Lite and the mobile WebApp. Originally created and developed by **ItsVexor / VexorStudio**.
+Legacy Sensor, Legacy Sensor Lite and the mobile WebApp are now available to the community.
 
-Developers will be able to explore and adapt the released code in accordance with its applicable licenses.
+Originally created and developed by **ItsVexor / VexorStudio**.
+
+Developers are welcome to explore the source code, improve tracking, create their own versions and integrate Legacy Sensor into their own projects, in accordance with the applicable licenses.
+
+[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-8A2BE2?style=for-the-badge&logo=github)](https://github.com/VexorstudioitsVexorOpenSource/VexorstudioitsVexorOpenSource/tree/main)
+
+[![Official Website](https://img.shields.io/badge/Legacy_Sensor-Official_Website-blue?style=for-the-badge)](https://itsvexor.github.io/LegacySensor/)
 
 The other projects featured above are not necessarily open source.
 
