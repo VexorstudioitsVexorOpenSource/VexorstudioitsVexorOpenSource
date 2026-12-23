@@ -11,6 +11,24 @@ Independent game and software development.
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TheJDVexor)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@byitsvexor)
 
+## Credits & Attribution
+
+Legacy Sensor was originally created and developed by **ItsVexor / VexorStudio**.
+
+If you use, modify, redistribute or integrate Legacy Sensor or any part of its source code into your own projects, games or modifications, please retain proper credit to the original creator.
+
+Suggested attribution:
+
+**Based on Legacy Sensor — originally created and developed by ItsVexor / VexorStudio.**
+
+Please include a link to the original project whenever possible:
+
+https://itsvexor.github.io/LegacySensor/
+
+Community contributions, improvements, forks and custom implementations are welcome. However, please respect the original authorship and do not claim the original Legacy Sensor project as your own creation.
+
+Thank you for respecting the work behind Legacy Sensor and supporting its future development! 💜
+
 </div>
 
 ---
