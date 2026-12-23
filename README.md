@@ -62,6 +62,69 @@ Developers will be able to explore and adapt the released code in accordance wit
 
 The other projects featured above are not necessarily open source.
 
+## How to use Legacy Sensor
+
+1. Download or build Legacy Sensor FULL or LITE.
+2. Select your preferred tracking method.
+3. Configure the compatible Kinect10.dll for your game.
+4. Launch Legacy Sensor and initialize tracking.
+5. Launch your game and enable Kinect support.
+
+Legacy Sensor provides an alternative to physical Kinect hardware by transmitting motion tracking data through a compatible Kinect DLL.
+
+## Kinect DLL Development & Game Compatibility
+
+Legacy Sensor is not limited to a single game or modification.
+
+It is designed to work with games that support Kinect v1 and use the Kinect10.dll interface, provided that the required functions and tracking data are correctly implemented.
+
+### Developing your own Kinect DLL
+
+For developers interested in integrating Legacy Sensor into their own games or modifications, I recommend using [Ghidra](https://ghidra-sre.org/) to analyze game binaries that you are authorized to inspect.
+
+Ghidra can help developers understand:
+
+- Which Kinect functions the game requires
+- Which functions are imported from Kinect10.dll
+- How the game initializes the Kinect sensor
+- How skeleton and joint data are processed
+- Which data structures and tracking information the game expects
+
+The Kinect DLL implementation can then be adapted to meet the requirements of the specific game.
+
+### Improving tracking and scoring
+
+Developers are encouraged to experiment with:
+
+- Skeleton joint mapping
+- Tracking accuracy
+- Coordinate conversion
+- Movement smoothing
+- Tracking latency
+- Scoring compatibility
+- Multiplayer tracking
+- Alternative pose estimation systems
+
+### Supported projects
+
+Legacy Sensor has been tested with:
+
+- Legacy Offline
+- Legacy Lab
+- Dreyn's Just Dance 2021
+
+Other Kinect-compatible games and modifications may also be supported by adapting the Kinect DLL implementation.
+
+Compatibility depends on the game's requirements and is not guaranteed for every title.
+
+## Build your own version
+
+Developers can adapt Legacy Sensor to their own projects, improve tracking, create custom interfaces or integrate its functionality directly into their games in accordance with the applicable licenses.
+
+Legacy Sensor was originally created and developed by **ItsVexor / VexorStudio**.
+
+The future of Legacy Sensor is now open to the community.
+
 ---
 
 <div align="center">
