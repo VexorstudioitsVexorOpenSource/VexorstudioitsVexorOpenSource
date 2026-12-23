@@ -80,7 +80,7 @@ Originally created and developed by **ItsVexor / VexorStudio**.
 
 Developers are welcome to explore the source code, improve tracking, create their own versions and integrate Legacy Sensor into their own projects, in accordance with the applicable licenses.
 
-[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-8A2BE2?style=for-the-badge&logo=github)](https://github.com/VexorstudioitsVexorOpenSource/VexorstudioitsVexorOpenSource/tree/main)
+[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-8A2BE2?style=for-the-badge&logo=github)](https://github.com/VexorstudioitsVexorOpenSource/LegacySensorOpenSource)
 
 [![Official Website](https://img.shields.io/badge/Legacy_Sensor-Official_Website-blue?style=for-the-badge)](https://itsvexor.github.io/LegacySensor/)
 
